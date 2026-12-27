@@ -1,0 +1,9 @@
+Deliverable,Status,Remarks
+Daily returns,Completed,"45,960 observations"
+CAGR,Completed with limitations,1-year and 3-year calculated; 5-year unavailable
+Sharpe and Sortino,Provisional,Calculated from supplied NAV data
+Maximum drawdown,Provisional,Calculated from supplied NAV data
+Alpha and Beta,Failed validation,Near-zero fund-benchmark correlations
+Fund scorecard,Generated - provisional,40 schemes ranked; Alpha excluded
+Benchmark chart,Generated - unvalidated,Two supplied benchmark series used
+Tracking error,Calculated - unvalidated,10 fund-benchmark comparisons

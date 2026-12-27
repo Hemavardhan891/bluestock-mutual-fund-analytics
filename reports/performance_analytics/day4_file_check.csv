@@ -1,0 +1,11 @@
+file,status
+returns_computed.csv,FOUND
+cagr_report.csv,FOUND
+risk_metrics.csv,FOUND
+max_drawdown.csv,FOUND
+alpha_beta.csv,FOUND
+fund_scorecard.csv,FOUND
+tracking_error.csv,FOUND
+benchmark_chart.png,FOUND
+source_metric_reconciliation.csv,FOUND
+data_quality_validation.csv,FOUND

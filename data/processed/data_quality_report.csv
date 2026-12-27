@@ -1,0 +1,11 @@
+dataset,rows_after_cleaning,columns,missing_values,duplicates_removed
+clean_fund_master.csv,40,15,0,0
+clean_nav.csv,46000,3,0,0
+clean_aum.csv,90,5,0,0
+clean_monthly_sip.csv,48,6,12,0
+clean_category_inflows.csv,144,3,0,0
+clean_industry_folios.csv,21,6,0,0
+clean_performance.csv,40,21,0,0
+clean_transactions.csv,32778,15,0,0
+clean_portfolio_holdings.csv,322,8,0,0
+clean_benchmark_indices.csv,8050,3,0,0

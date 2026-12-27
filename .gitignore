@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Generated data and local database
+data/db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep supplied raw CSVs in this project package for local work.
+# Before publishing to GitHub, confirm company policy on redistributing supplied data.
+
+# Power BI temporary/backup files
+*.tmp
+*.bak

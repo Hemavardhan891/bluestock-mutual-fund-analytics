@@ -1,0 +1,7 @@
+check,result,status
+NAV records available,46000,PASS
+Unique fund codes in NAV,40,PASS
+Duplicate fund-date records after de-duplication,0,PASS
+Non-positive NAV records after filtering,0,PASS
+5-year CAGR available,40,REVIEW
+Regression alpha/beta rows,40,PASS
